@@ -1,7 +1,3 @@
-Tabii 👇 kopyalamaya hazır şekilde tam metin olarak veriyorum:
-
----
-
 # 🎲 Tenzies Game
 
 A simple React + Vite game where you roll dice until all numbers match.
